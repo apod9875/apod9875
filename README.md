@@ -1,39 +1,37 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Abdelrahman Mabed, Software and AI Engineer. Go backends, TypeScript frontends, LLM features.">
-</picture>
+<a href="https://github.com/apod9875/apod9875/discussions/new?category=general"><img src="assets/hero.svg" width="100%" alt="Abdelrahman Mabed, عبدالرحمن معبد. Software and AI Engineer."></a>
 
-I'm a software and AI engineer. I build full web platforms: the Go services and databases behind them, the React and Next.js interfaces in front, and the AI features inside. I also build for Android with Kotlin.
+I'm a software and AI engineer. I build web platforms in Go and TypeScript, Android apps in Kotlin, and the AI features inside them.
 
-I'm getting ready to launch open source apps, and I'm looking for people to build them with.
+I'm getting ready to launch open source apps, and I want to build them with other people. **[Write to me](https://github.com/apod9875/apod9875/discussions/new?category=general)** in Arabic or English.
 
-**[Start a conversation](https://github.com/apod9875/apod9875/discussions/new?category=general)** in Arabic or English · **[Try my live app](https://quran-radio.apod9875.workers.dev/)** · **[See my code](https://github.com/apod9875?tab=repositories&type=source)**
+## Put your star on my wall
 
-## Featured project
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20saffron&body=Press%20Create%20to%20place%20your%20star."><img src="assets/wall.svg" width="100%" alt="A wall of eight-point star tiles placed by visitors. The star marked YOU is next."></a>
 
-### [Quran Radio](https://github.com/apod9875/Quran-Radio)
+Choose a colour, then press **Create** on the page that opens. A small robot places your star with the first two letters of your username. When four neighbouring stars are filled, the tile between them lights up.
 
-Live Holy Quran radio for the web and Android, with an Arabic interface.
+<p>
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20saffron&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-saffron.svg" width="64" alt="Place a saffron star"></a>
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20turquoise&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-turquoise.svg" width="64" alt="Place a turquoise star"></a>
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20coral&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-coral.svg" width="64" alt="Place a coral star"></a>
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20pearl&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-pearl.svg" width="64" alt="Place a pearl star"></a>
+<a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20sky&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-sky.svg" width="64" alt="Place a sky blue star"></a>
+</p>
 
-- More than 150 stations, plus live streams from Makkah and Madinah
-- Surah downloads for listening offline, and a sleep timer
-- Installable web app on Cloudflare Workers, and a native Android app in Kotlin and Jetpack Compose
+Newest stars: <!-- newest --><!-- /newest -->
 
-[Open the app](https://quran-radio.apod9875.workers.dev/) · [Read the code](https://github.com/apod9875/Quran-Radio) · [Report a bug or suggest a feature](https://github.com/apod9875/Quran-Radio/issues/new)
+## My year in tiles
 
-## Build with me
-
-You don't need to be an expert. Code, design, translation, testing and documentation all help.
-
-1. **Pick something.** Look through the [open issues](https://github.com/apod9875/Quran-Radio/issues), or bring your own idea.
-2. **Tell me about it.** [Start a discussion](https://github.com/apod9875/apod9875/discussions/new?category=general) so we can agree on the approach before you spend time on it.
-3. **Open a pull request.** Small, focused changes are the easiest to review and merge.
-
-Have a project of your own that needs a Go, TypeScript or AI engineer? [Tell me about that too](https://github.com/apod9875/apod9875/discussions/new?category=general).
+<img src="assets/year.svg" width="100%" alt="My GitHub contributions over the last year, one star tile for every day. Redrawn daily.">
 
 ## What I work with
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Backend: Go, Rust, Fiber, Node.js, Express, REST, OpenTelemetry. Frontend: TypeScript, React, Next.js, Tailwind CSS, TanStack Query. AI: LLM integration, multiple providers, usage limits, Gemini. Data: PostgreSQL, Redis, Supabase, S3 storage. Mobile: Kotlin, Jetpack Compose, PWA. Tools: Docker, Cloudflare Workers, Playwright, Vitest.">
-</picture>
+<img src="assets/stack.svg" width="100%" alt="Go, TypeScript, Rust, React, Next.js, Kotlin, LLMs, PostgreSQL, Redis, Node.js, Fiber, Docker, Tailwind CSS, Supabase, Cloudflare Workers, Gemini, Playwright">
+
+## Build with me
+
+Code, design, translation, testing and documentation all help, and you don't need to be an expert.
+
+1. **Bring an idea,** or ask me what needs help right now.
+2. **[Tell me about it](https://github.com/apod9875/apod9875/discussions/new?category=general)** so we can agree on the approach before you spend time on it.
+3. **Open a pull request.** Small, focused changes are the easiest to review.

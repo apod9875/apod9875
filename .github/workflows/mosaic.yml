@@ -1,0 +1,41 @@
+name: Mosaic
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run handles every open star issue, so a skipped run loses nothing.
+concurrency:
+  group: mosaic
+
+jobs:
+  draw:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'star:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - run: echo "REPLIES=$RUNNER_TEMP/replies.json" >> "$GITHUB_ENV"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - run: python3 mosaic/build.py claims
+      - name: Save the wall
+        run: |
+          git add assets mosaic/wall.json README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw the mosaic"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - run: python3 mosaic/build.py reply
