@@ -35,5 +35,5 @@ Have a project of your own that needs a Go, TypeScript or AI engineer? [Tell me 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Backend: Go, Fiber, Node.js, Express, REST, OpenTelemetry. Frontend: TypeScript, React, Next.js, Tailwind CSS, TanStack Query. AI: LLM integration, multiple providers, usage limits, Gemini. Data: PostgreSQL, Redis, Supabase, S3 storage. Mobile: Kotlin, Jetpack Compose, PWA. Tools: Docker, Cloudflare Workers, Playwright, Vitest.">
+  <img src="assets/stack-light.svg" width="100%" alt="Backend: Go, Rust, Fiber, Node.js, Express, REST, OpenTelemetry. Frontend: TypeScript, React, Next.js, Tailwind CSS, TanStack Query. AI: LLM integration, multiple providers, usage limits, Gemini. Data: PostgreSQL, Redis, Supabase, S3 storage. Mobile: Kotlin, Jetpack Compose, PWA. Tools: Docker, Cloudflare Workers, Playwright, Vitest.">
 </picture>
