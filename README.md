@@ -18,7 +18,7 @@ Choose a colour, then press **Create** on the page that opens. A small robot pla
 <a href="https://github.com/apod9875/apod9875/issues/new?title=star%3A%20sky&body=Press%20Create%20to%20place%20your%20star."><img src="assets/star-sky.svg" width="64" alt="Place a sky blue star"></a>
 </p>
 
-Newest stars: <!-- newest --><!-- /newest -->
+Newest stars: <!-- newest -->[apod9875](https://github.com/apod9875)<!-- /newest -->
 
 ## My year in tiles
 
